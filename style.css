@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <div class="avatar">JP</div>
+    <h2>Jinsha P</h2>
+    <p class="role">Aspiring AI Engineer</p>
+
+    <div class="status-box">
+      <span>Status:</span>
+      <strong id="status">Learning</strong>
+    </div>
+
+    <button id="statusBtn">Change Status</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+style.css
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #121826;
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  background: #1f2937;
+  color: white;
+  width: 300px;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  background: #3b82f6;
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 15px;
+}
+
+.role {
+  color: #9ca3af;
+  margin-bottom: 20px;
+}
+
+.status-box {
+  background: #111827;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+button {
+  background: #10b981;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:hover {
+  background: #059669;
+}

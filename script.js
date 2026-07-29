@@ -1,0 +1,1 @@
+const statuses = [ "Learning", "Building Projects", "Practicing Coding", "Applying for Internships", "Ready for Placement" ]; let index = 0; const statusText = document.getElementById("status"); const button = document.getElementById("statusBtn"); button.addEventListener("click", () => { index = (index + 1) % statuses.length; statusText.textContent = statuses[index]; });
